@@ -36,8 +36,7 @@ if __name__ == "__main__":
     body_2 = HollowBody(2, 4, 2, 1)
     body_3 = SameBodies(2, 4, 2, 3)
     body_4 = Body(2, 4, 1)
+
     print(body_1.volume(), body_2.volume(), body_3.volume())
     print(body_1 - body_4)
     print(body_1 - body_3)
-
-        
